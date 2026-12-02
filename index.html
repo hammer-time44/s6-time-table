@@ -88,7 +88,7 @@ function draw(keep){
       h='<div class="hero" style="--k:'+r.k+'"><div class="hl"><span class="lb">'+(n?'<i class="dot"></i>NOW':'UP NEXT')+'</span><span>'+(n?"Ends in "+fmt(r.g[1]-nm):"In "+fmt(r.g[0]-nm))+'</span></div><div class="hv"><small>'+k.p+'</small><b>'+k.n+'</b></div><div class="hs">'+r.c[0]+'</div><div class="ht">'+f12(r.g[0])+(k.f?' \u00b7 Floor '+k.f:'')+'</div>'+(n?'<div class="pr"><i style="width:'+Math.round((nm-r.g[0])/(r.g[1]-r.g[0])*100)+'%"></i></div>':'')+'</div>'}
     else h='<div class="done">No more classes today</div>'}
   list.innerHTML=h+'<div class="sec">Schedule</div><div class="grp">'+rows.map(function(r,i){var k=room(r.c[2]);
-    return'<div class="row'+(st[i]=="past"?' past':'')++'" style="--k:'+r.k+'"><div class="tm">'+f12(r.g[0])+'</div><div class="bar" style="background:'+r.k+'"></div><div class="mid"><div class="s">'+r.c[0]+'</div><div class="c">'+r.c[1]+'</div></div><div class="rm"><small>'+k.p+'</small><b>'+k.n+'</b></div></div>'}).join("")+'</div>';
+    return'<div class="row'+(st[i]=="past"?' past':'')+'" style="--k:'+r.k+'"><div class="tm">'+f12(r.g[0])+'</div><div class="bar" style="background:'+r.k+'"></div><div class="mid"><div class="s">'+r.c[0]+'</div><div class="c">'+r.c[1]+'</div></div><div class="rm"><small>'+k.p+'</small><b>'+k.n+'</b></div></div>'}).join("")+'</div>';
   list.scrollTop=keep?sc:0;
 }
 document.getElementById("wk").onclick=function(e){var b=e.target.closest(".d");if(b){cur=+b.dataset.i;draw()}};

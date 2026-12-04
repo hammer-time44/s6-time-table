@@ -156,7 +156,7 @@ function swipeEnd(e){if(sx===null)return;sx=null;if(ax!="x")return;var to=day+(m
   if(!calm)parts().forEach(function(el){el.animate([{transform:"translateX("+(ok?dir*innerWidth*.6:from)+"px)",opacity:ok?0:1},{transform:"none",opacity:1}],{duration:420,easing:"cubic-bezier(.22,1,.36,1)"})})}
 $("app").addEventListener("touchend",swipeEnd);$("app").addEventListener("touchcancel",swipeEnd);
 addEventListener("resize",size);size();update();wake();
-var it=$("intro");if(it){if(calm)it.remove();else{it.firstChild.animate([{transform:"translateY(0)",opacity:1},{transform:"translateY(0)",opacity:1,offset:.18,easing:"cubic-bezier(.4,0,.2,1)"},{transform:"translateY(-62vh)",opacity:0}],{duration:850});
+var it=$("intro");if(it){if(calm)it.remove();else{it.firstChild.animate([{transform:"translateY(-1vw)",opacity:1},{transform:"translateY(-1vw)",opacity:1,offset:.18,easing:"cubic-bezier(.4,0,.2,1)"},{transform:"translateY(-62vh)",opacity:0}],{duration:850});
  it.animate([{opacity:1},{opacity:1,offset:.55},{opacity:0}],{duration:850,fill:"forwards"}).onfinish=function(){it.remove()}}}
 </script>
 </body>
